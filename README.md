@@ -332,9 +332,8 @@ Please ensure you have access to the appropriate datasets before running the ana
 ### Citation
 
 If you use this analysis pipeline, please cite our paper:
-```
-[[Paper citation to be added upon publication]](https://www.biorxiv.org/content/10.1101/2023.12.22.573083v2)
-```
+
+McKeever, P. M., Sababi, A. M., Sharma, R., Xu, Z., Xiao, S., McGoldrick, P., Ketela, T., Sato, C., Moreno, D., Visanji, N., Kovacs, G. G., Keith, J., Zinman, L., Rogaeva, E., Goodarzi, H., Bader, G. D., & Robertson, J. (2025). Single-nucleus transcriptome atlas of orbitofrontal cortex in ALS with a deep learning-based decoding of alternative polyadenylation mechanisms. *Cell Genomics*, *5*(12), 101007. https://www.cell.com/cell-genomics/fulltext/S2666-979X(25)00263-0
 
 For questions about the analysis pipeline, please open an issue in the GitHub repository.
 
